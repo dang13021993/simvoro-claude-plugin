@@ -1,6 +1,6 @@
 # SimVoro
 
-Tools from the `simvoro` MCP server (https://simvoro.com/api/mcp):
+Tools from the `simvoro` server declared by the Gemini extension:
 
 | The user wants | Tool |
 |---|---|
