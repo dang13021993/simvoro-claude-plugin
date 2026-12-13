@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "simvoro": {
-      "type": "http",
-      "url": "https://simvoro.com/api/mcp"
-    }
-  }
-}
